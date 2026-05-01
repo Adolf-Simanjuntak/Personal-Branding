@@ -3,10 +3,10 @@
 Tugas praktikum Pertemuan 2 - Pemrograman Mobile.
 
 ## 📸 Screenshots
-<Image
-        source={require("../../assets/images/hasil.png")}
-        style={styles.profilePic}
-      />
+![Hasil-Project](./assets/images/hasil.png)
+
+> Catatan: Pastikan file `hasil.png` berada di dalam folder `assets/images`.
+
 ## 🛠️ Tech Stack
 - **Framework:** React Native (Expo SDK 50)
 - **Navigation:** Expo Router
